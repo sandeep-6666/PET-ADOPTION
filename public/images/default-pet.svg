@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGradPet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F3E8FF" />
+      <stop offset="100%" stop-color="#E9D5FF" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="30" fill="url(#bgGradPet)" />
+
+  <!-- Cute Minimalist Paw Graphic -->
+  <g transform="translate(100, 90)">
+    <!-- Main Paw Pad -->
+    <path d="M 50 110 C 20 80, 20 40, 50 20 C 80 0, 120 0, 150 20 C 180 40, 180 80, 150 110 C 130 130, 70 130, 50 110 Z" fill="#9333EA" transform="translate(0, 40)" />
+    
+    <!-- Small Toe Pads -->
+    <ellipse cx="40" cy="50" rx="20" ry="25" fill="#A855F7" />
+    <ellipse cx="80" cy="20" rx="22" ry="28" fill="#A855F7" />
+    <ellipse cx="120" cy="20" rx="22" ry="28" fill="#A855F7" />
+    <ellipse cx="160" cy="50" rx="20" ry="25" fill="#A855F7" />
+  </g>
+  
+  <!-- Text Label -->
+  <text x="50%" y="330" text-anchor="middle" font-family="'Outfit', 'Inter', sans-serif" font-weight="700" font-size="20" fill="#6B21A8">
+    Your New Best Friend 🐾
+  </text>
+</svg>

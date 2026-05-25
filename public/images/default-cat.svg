@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGradCat" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#BAE6FD" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="30" fill="url(#bgGradCat)" />
+
+  <!-- Cute Minimalist Cat Graphic -->
+  <g transform="translate(100, 100)">
+    <!-- Ears -->
+    <polygon points="40,50 30,10 70,60" fill="#0369A1" stroke="#0369A1" stroke-width="8" stroke-linejoin="round" />
+    <polygon points="160,50 170,10 130,60" fill="#0369A1" stroke="#0369A1" stroke-width="8" stroke-linejoin="round" />
+    
+    <!-- Inner Ears -->
+    <polygon points="43,47 37,20 63,53" fill="#F472B6" />
+    <polygon points="157,47 163,20 137,53" fill="#F472B6" />
+
+    <!-- Head -->
+    <ellipse cx="100" cy="90" rx="70" ry="55" fill="#0EA5E9" />
+    
+    <!-- Eyes -->
+    <ellipse cx="70" cy="85" rx="8" ry="12" fill="#1E293B" />
+    <ellipse cx="130" cy="85" rx="8" ry="12" fill="#1E293B" />
+    <circle cx="72" cy="82" r="3" fill="#FFFFFF" />
+    <circle cx="132" cy="82" r="3" fill="#FFFFFF" />
+
+    <!-- Nose -->
+    <polygon points="96,100 104,100 100,105" fill="#F472B6" stroke="#F472B6" stroke-width="2" stroke-linejoin="round" />
+
+    <!-- Mouth -->
+    <path d="M 92 112 Q 100 118, 100 112 Q 100 118, 108 112" stroke="#1E293B" stroke-width="4" stroke-linecap="round" fill="none" />
+    
+    <!-- Whiskers -->
+    <line x1="40" y1="95" x2="10" y2="92" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round" />
+    <line x1="40" y1="105" x2="8" y2="107" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round" />
+    <line x1="160" y1="95" x2="190" y2="92" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round" />
+    <line x1="160" y1="105" x2="192" y2="107" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Cute Blush -->
+    <circle cx="50" cy="100" r="8" fill="#F472B6" opacity="0.6" />
+    <circle cx="150" cy="100" r="8" fill="#F472B6" opacity="0.6" />
+  </g>
+  
+  <!-- Text Label -->
+  <text x="50%" y="330" text-anchor="middle" font-family="'Outfit', 'Inter', sans-serif" font-weight="700" font-size="20" fill="#0369A1">
+    Adopt Me Today 🐱
+  </text>
+</svg>

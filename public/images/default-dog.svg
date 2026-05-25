@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Background -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFEDD5" />
+      <stop offset="100%" stop-color="#FED7AA" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="30" fill="url(#bgGrad)" />
+
+  <!-- Cute Minimalist Dog Graphic -->
+  <g transform="translate(100, 100)">
+    <!-- Ears -->
+    <path d="M 40 40 C 10 20, 10 90, 30 110" fill="#7C2D12" stroke="#7C2D12" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 160 40 C 190 20, 190 90, 170 110" fill="#7C2D12" stroke="#7C2D12" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Head -->
+    <ellipse cx="100" cy="90" rx="70" ry="60" fill="#EA580C" />
+    
+    <!-- Snout area -->
+    <ellipse cx="100" cy="110" rx="40" ry="30" fill="#FDBA74" />
+    
+    <!-- Eyes -->
+    <circle cx="75" cy="80" r="10" fill="#1E293B" />
+    <circle cx="125" cy="80" r="10" fill="#1E293B" />
+    <circle cx="78" cy="77" r="3" fill="#FFFFFF" />
+    <circle cx="128" cy="77" r="3" fill="#FFFFFF" />
+
+    <!-- Nose -->
+    <path d="M 90 102 C 90 98, 110 98, 110 102 C 110 108, 90 108, 90 102 Z" fill="#1E293B" />
+
+    <!-- Mouth -->
+    <path d="M 95 115 Q 100 120, 105 115" stroke="#1E293B" stroke-width="4" stroke-linecap="round" fill="none" />
+    
+    <!-- Cute Blush -->
+    <circle cx="50" cy="98" r="8" fill="#F87171" opacity="0.6" />
+    <circle cx="150" cy="98" r="8" fill="#F87171" opacity="0.6" />
+  </g>
+  
+  <!-- Text Label -->
+  <text x="50%" y="330" text-anchor="middle" font-family="'Outfit', 'Inter', sans-serif" font-weight="700" font-size="20" fill="#7C2D12">
+    Waiting for You 🐾
+  </text>
+</svg>

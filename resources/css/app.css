@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --pp-shadow-soft: 0 10px 30px -18px rgba(15, 23, 42, 0.35);
+        --pp-shadow-premium: 0 24px 60px -36px rgba(15, 23, 42, 0.55);
+        --pp-motion-fast: 220ms;
+        --pp-motion-base: 320ms;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-slate-50 text-slate-800 antialiased;
+    }
+
+    h1, h2, h3, h4 {
+        @apply tracking-tight;
+    }
+
+    p {
+        @apply leading-7;
+    }
+}
+
+@layer components {
+    .container-shell {
+        @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center rounded-xl bg-orange-500 px-6 py-3 text-sm font-semibold text-white shadow-sm transition duration-300 hover:-translate-y-0.5 hover:bg-orange-600 hover:shadow-lg active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-orange-300 focus:ring-offset-2;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-slate-700 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-slate-400 hover:text-slate-900 hover:shadow-md active:translate-y-0 focus:outline-none focus:ring-2 focus:ring-slate-200 focus:ring-offset-2;
+    }
+
+    .section-title {
+        @apply text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl;
+    }
+
+    .section-copy {
+        @apply mt-3 text-base text-slate-600 sm:text-lg;
+    }
+
+    .card-premium {
+        @apply rounded-3xl border border-slate-200 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-xl;
+        transition-duration: var(--pp-motion-base);
+        box-shadow: var(--pp-shadow-soft);
+    }
+
+    .glass-surface {
+        @apply border border-white/40 bg-white/70 backdrop-blur-xl;
+    }
+
+    .gradient-ring {
+        background: linear-gradient(135deg, rgba(251, 146, 60, 0.45), rgba(249, 115, 22, 0.15), rgba(255, 255, 255, 0.65));
+    }
+
+    .section-shell {
+        @apply py-12 sm:py-16;
+    }
+}
+
+@layer utilities {
+    .fx-reveal {
+        opacity: 0;
+        transform: translateY(12px);
+        transition: opacity 650ms ease, transform 650ms ease;
+    }
+
+    .fx-reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .fx-parallax {
+        transform: translateY(var(--pp-parallax, 0px));
+        transition: transform 140ms linear;
+    }
+}
